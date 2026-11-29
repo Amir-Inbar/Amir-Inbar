@@ -14,6 +14,10 @@
 
 ## About me
 
+<table>
+<tr>
+<td width="62%" valign="middle">
+
 ```python
 from dataclasses import dataclass
 
@@ -35,6 +39,13 @@ class Engineer:
     def say_hi(self) -> str:
         return "Happy to talk LLM infra, Python, or a tool that should exist."
 ```
+
+</td>
+<td width="38%" align="center" valign="middle">
+<img src="assets/sphere.svg" width="300" alt="Rotating 3D network sphere, rendered from a Python 3D projection into an animated SVG">
+</td>
+</tr>
+</table>
 
 I'm a backend engineer who likes owning a problem end to end: the API, the data
 layer, the tests, the container and the deploy pipeline. At **Proofpoint** I work
