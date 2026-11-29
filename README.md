@@ -28,7 +28,7 @@ class Engineer:
     role: str = "Backend Engineer @ Proofpoint"
     based_in: str = "Tel Aviv"
     languages: tuple[str, ...] = ("Python", "TypeScript", "Java")
-    building: str = "infrastructure that makes LLM features reliable and affordable"
+    building: str = "reliable, affordable LLM infrastructure"
     into: tuple[str, ...] = (
         "LLM systems in production",
         "distributed systems",
@@ -37,7 +37,7 @@ class Engineer:
     )
 
     def say_hi(self) -> str:
-        return "Happy to talk LLM infra, Python, or a tool that should exist."
+        return "Always up for LLM infra, Python or systems talk."
 ```
 
 </td>
