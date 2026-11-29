@@ -19,21 +19,23 @@
 from dataclasses import dataclass
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True)  # shared mutable state is how postmortems start
 class Engineer:
     name: str = "Amir Inbar"
     role: str = "Backend Engineer @ Proofpoint"
     based_in: str = "Tel Aviv"
     languages: tuple[str, ...] = ("Python", "TypeScript", "Java")
-    building: str = "reliable, affordable LLM infrastructure"
     into: tuple[str, ...] = (
         "LLM systems in production",
         "distributed systems",
         "AI agents & automation",
-        "developer experience",
     )
+    consistency: str = "eventual"  # email replies included
+    trusts_llm_output: bool = False  # until the evals say otherwise
+    timeout_s: float = 30.0  # inherited; nobody remembers why 30
 
     def say_hi(self) -> str:
+        """Idempotent. Safe to retry."""
         return "Always up for LLM infra, Python or systems talk."
 ```
 
