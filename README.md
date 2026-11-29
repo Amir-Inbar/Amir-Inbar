@@ -16,7 +16,7 @@
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td width="58%" valign="middle">
 
 ```python
 from dataclasses import dataclass
@@ -41,8 +41,8 @@ class Engineer:
 ```
 
 </td>
-<td width="38%" align="center" valign="middle">
-<img src="assets/sphere.svg" width="300" alt="Rotating 3D network sphere, rendered from a Python 3D projection into an animated SVG">
+<td width="42%" align="center" valign="middle">
+<img src="assets/sphere.svg" width="380" alt="Rotating 3D network sphere, rendered from a Python 3D projection into an animated SVG">
 </td>
 </tr>
 </table>
