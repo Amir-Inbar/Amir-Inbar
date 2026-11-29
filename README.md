@@ -15,9 +15,9 @@ I'm a backend engineer in Tel Aviv. At **Proofpoint** I build Java/Spring
 services with Redis and AWS, and work on systems that put LLMs into production.
 
 Outside work I like owning a problem end to end: the API, the data layer, the
-tests, the container and the deploy pipeline. Lately that means LLM
-infrastructure, the unglamorous parts that make AI features reliable and
-affordable, plus small tools that remove friction from my own day.
+tests, the container and the deploy pipeline. Lately that means LLM infrastructure
+like [**llm-gateway**](https://github.com/Amir-Inbar/llm-gateway): the unglamorous parts
+that make AI features reliable and affordable.
 
 ## What I'm into
 
@@ -25,22 +25,6 @@ affordable, plus small tools that remove friction from my own day.
 - **Distributed systems:** staying correct under concurrency and partial failure
 - **AI agents and automation:** MCP servers, workflow automation, letting models call real tools safely
 - **Developer experience:** small, sharp tools; clear docs; CI that proves things work
-
-## Things I've built
-
-<img src="assets/llm-gateway-flow.svg" alt="Animated diagram: a request flows from the client through llm-gateway's rate limiter, cache and router to a primary LLM, falling back to a secondary one" width="100%">
-
-**[llm-gateway](https://github.com/Amir-Inbar/llm-gateway)** · Python · FastAPI · Redis · Postgres · Helm<br>
-An OpenAI-compatible gateway in front of LLM providers. It does per-key token-bucket rate limiting (an atomic Redis Lua script), caching for deterministic requests, and fallback with circuit breakers, plus usage accounting and Prometheus metrics. It's deployed to Kubernetes in CI on every PR, and the design trade-offs are written up as ADRs.
-
-**[screenhop](https://github.com/Amir-Inbar/screenhop)** · Swift · macOS<br>
-One shortcut moves the focused window, even a native Full Screen one, to another monitor. It has a pure, unit-tested core behind protocols and verifies every Full Screen step instead of sleeping and hoping.
-
-**[feedly](https://github.com/Amir-Inbar/feedly)** · React · TypeScript<br>
-A social feed with debounced infinite scroll, instant client-side likes, and impression tracking via IntersectionObserver.
-
-**[leetcode-solutions-hub](https://github.com/Amir-Inbar/leetcode-solutions-hub)** · JavaScript<br>
-Interview problems I've worked through, from binary search to implementing Promise.
 
 ## Tech I work with
 
