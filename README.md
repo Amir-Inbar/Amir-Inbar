@@ -9,8 +9,6 @@
 <img src="https://img.shields.io/badge/Tel_Aviv-IL-7C5CFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Tel Aviv">
 
 
-<img src="assets/sphere.svg" width="340" alt="Rotating 3D network sphere, computed in Python and rendered as an animated SVG">
-
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">
