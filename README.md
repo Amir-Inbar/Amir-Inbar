@@ -8,15 +8,14 @@
 <img src="https://img.shields.io/badge/Python-first-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python first">
 <img src="https://img.shields.io/badge/Tel_Aviv-IL-7C5CFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Tel Aviv">
 
+
+<img src="assets/sphere.svg" width="340" alt="Rotating 3D network sphere, computed in Python and rendered as an animated SVG">
+
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## About me
-
-<table>
-<tr>
-<td width="58%" valign="middle">
 
 ```python
 from dataclasses import dataclass
@@ -39,13 +38,6 @@ class Engineer:
     def say_hi(self) -> str:
         return "Always up for LLM infra, Python or systems talk."
 ```
-
-</td>
-<td width="42%" align="center" valign="middle">
-<img src="assets/sphere.svg" width="380" alt="Rotating 3D network sphere, rendered from a Python 3D projection into an animated SVG">
-</td>
-</tr>
-</table>
 
 I'm a backend engineer who likes owning a problem end to end: the API, the data
 layer, the tests, the container and the deploy pipeline. At **Proofpoint** I work
